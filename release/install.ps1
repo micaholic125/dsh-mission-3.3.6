@@ -1,4 +1,4 @@
-# MO 平衡补丁 v1.0.0 — 安装脚本
+# MO 平衡补丁 v1.0.1 — 安装脚本
 # 目标：把 _internal\rulesmo.ini 复制到 MO 3.3.6 游戏目录，实现外置覆盖。
 # 安全：不修改任何 .mix/.exe；安装前自动备份已有同名文件；安装后校验 SHA256。
 
@@ -22,7 +22,7 @@ function Warn($m) { Write-Host ("  [!!]   " + $m) -ForegroundColor Yellow }
 function Die($m)  { Write-Host ""; Write-Host ("  [失败] " + $m) -ForegroundColor Red; Write-Host ""; exit 1 }
 
 Line
-Write-Host "  MO 3.3.6 平衡补丁 v1.0.0 — 安装" -ForegroundColor Cyan
+Write-Host "  MO 3.3.6 平衡补丁 v1.0.1 — 安装" -ForegroundColor Cyan
 Write-Host "  Mental Omega 3.3.6 Balance Patch - Install" -ForegroundColor DarkGray
 Line
 Write-Host ""
@@ -171,7 +171,7 @@ Ok "安装后 SHA256 校验一致"
 $logPath = Join-Path $found "MO平衡补丁_安装记录.txt"
 try {
     $log = @()
-    $log += "MO 3.3.6 平衡补丁 v1.0.0"
+    $log += "MO 3.3.6 平衡补丁 v1.0.1"
     $log += "时间: " + (Get-Date -Format "yyyy-MM-dd HH:mm:ss")
     $log += "游戏目录: " + $found
     $log += "补丁 SHA256: " + $payHash

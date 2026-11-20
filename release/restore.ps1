@@ -1,4 +1,4 @@
-# MO 平衡补丁 v1.0.0 — 恢复原版脚本
+# MO 平衡补丁 v1.0.1 — 恢复原版脚本
 # 目标：删除覆盖用 rulesmo.ini；若安装前备份过原文件，则还原备份。
 # 说明：MIX 内的原版规则文件从未被修改，删掉覆盖文件即恢复原版。
 
@@ -18,7 +18,7 @@ function Warn($m) { Write-Host ("  [!!]   " + $m) -ForegroundColor Yellow }
 function Die($m)  { Write-Host ""; Write-Host ("  [失败] " + $m) -ForegroundColor Red; Write-Host ""; exit 1 }
 
 Line
-Write-Host "  MO 3.3.6 平衡补丁 v1.0.0 — 恢复原版" -ForegroundColor Cyan
+Write-Host "  MO 3.3.6 平衡补丁 v1.0.1 — 恢复原版" -ForegroundColor Cyan
 Write-Host "  Restore to vanilla" -ForegroundColor DarkGray
 Line
 Write-Host ""
